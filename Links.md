@@ -2,6 +2,7 @@
 
 실습자료(Colab)
 
+https://colab.research.google.com
 
 
 Reference
