@@ -5,14 +5,25 @@
 
 ### Chap 2. Hello world in 텐서플로우
 
-  Colaboratory 에서 GPU로 실행하기 http://goo.gl/M4BBk4
+Colaboratory 에서 GPU로 실행하기 http://goo.gl/M4BBk4
 
-  MNIST 실습 http://goo.gl/UJ9GdT
+MNIST 소개 http://goo.gl/UJ9GdT
 
 
 ### Chap 4. 가벼운 파이썬문법과 TF API 리뷰
-  goo.gl/dcFygA
 
+Linear Regression 실습  http://goo.gl/dcFygA
+
+MNIST 숫자이미지 분류기 실습  http://goo.gl/RNCw2j
+
+타이타닉 생존자 예측모델  http://goo.gl/Wmu9T6
+
+
+### Chap 6. 뉴럴네트워크의 구현 실습
+
+Sin 그래프 예측모델   http://goo.gl/7vBBUu
+
+비행기 이륙거리 예측모델   http://goo.gl/3Fk9Ui
 
 
 ## Reference
