@@ -42,9 +42,7 @@ Sin 그래프 예측모델   http://goo.gl/7vBBUu
 
     모두를 위한 머신러닝/딥러닝 강의  (김성훈교수님) https://hunkim.github.io/ml/
     머신러닝을 배우려는 실무자를 위한 강의 (구글)    https://developers.google.com/machine-learning/crash-course/introduction-to-neural-networks/
-
     Deep Learning and Tensorflow Basic (이도엽님)    https://github.com/LeeDoYup/Deep-Learning-Tensorflow-Basic
-
     텐서플로우 공식사이트    www.tensorflow.org 
 
     Coursera 강의    Machine Learning(Andrew Ng.)    Neural Network for Machine Learning (Jeff. Hinton)
