@@ -44,6 +44,9 @@ HELLO단어기반 다음알파벳 예측하기    https://goo.gl/7fkbF4
 
 ## 발표자료(PDF)
 
+[PDF Download](https://github.com/jaeyong1/deeplearningforus/raw/master/presentation/DeepLearningForUs_Presentation.pdf)
+
+
 ***
 
 
