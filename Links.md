@@ -13,7 +13,9 @@ MNIST 실습 http://goo.gl/UJ9GdT
 ### Chap 4. 가벼운 파이썬문법과 TF API 리뷰
 goo.gl/dcFygA
 
-Reference
+
+
+## Reference
 
     본 발표자료는 “이것이 우리에게 딱 맞는 딥러닝 with 텐서플로”의 내용을 기반으로 하고 있습니다.
     또한, 내용의 이해를 돕기 위해서 선행연구자들이 인터넷에 공개해 놓은 자료를 차용하고 있습니다.
