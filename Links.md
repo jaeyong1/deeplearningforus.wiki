@@ -51,5 +51,6 @@ Sin 그래프 예측모델   http://goo.gl/7vBBUu
 
     Stanford Course
     cs231n (Convolutional Neural Networks for Visual Recognition)   
- 그 외 슬라이드에 표기
+
+    그 외 슬라이드에 표기
 
