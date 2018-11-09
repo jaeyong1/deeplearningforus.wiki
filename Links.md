@@ -1,4 +1,27 @@
-강의자료(PDF)
+발표자료(PDF)
 
-실습자료
+실습자료(Colab)
+
+
+
+Reference
+
+    본 발표자료는 “이것이 우리에게 딱 맞는 딥러닝 with 텐서플로”의 내용을 기반으로 하고 있습니다.
+    또한, 내용의 이해를 돕기 위해서 선행연구자들이 인터넷에 공개해 놓은 자료를 차용하고 있습니다.
+
+    이러한 내용들은 많은 분들이 함께 협업을 통해 만들어 나가고 있는 자료들이며, 
+    다음 사이트에서 원문을 찾아보실 수 있습니다.
+
+    모두를 위한 머신러닝/딥러닝 강의  (김성훈교수님) https://hunkim.github.io/ml/
+    머신러닝을 배우려는 실무자를 위한 강의 (구글)    https://developers.google.com/machine-learning/crash-course/introduction-to-neural-networks/
+
+    Deep Learning and Tensorflow Basic (이도엽님)    https://github.com/LeeDoYup/Deep-Learning-Tensorflow-Basic
+
+    텐서플로우 공식사이트    www.tensorflow.org 
+
+    Coursera 강의    Machine Learning(Andrew Ng.)    Neural Network for Machine Learning (Jeff. Hinton)
+
+    Stanford Course
+    cs231n (Convolutional Neural Networks for Visual Recognition)   
+ 그 외 슬라이드에 표기
 
