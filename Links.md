@@ -1,17 +1,16 @@
-발표자료(PDF)
+## 발표자료(PDF)
 
-실습자료(Colab)
 
-https://colab.research.google.com
+## 실습자료(Colab)
 
-Chap 2. Hello world in 텐서플로우
+### Chap 2. Hello world in 텐서플로우
 
 Colaboratory 에서 GPU로 실행하기 http://goo.gl/M4BBk4
 
 MNIST 실습 http://goo.gl/UJ9GdT
 
 
-Chap 4. 가벼운 파이썬문법과 TF API 리뷰
+### Chap 4. 가벼운 파이썬문법과 TF API 리뷰
 goo.gl/dcFygA
 
 Reference
