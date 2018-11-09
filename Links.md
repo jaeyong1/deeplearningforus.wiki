@@ -4,6 +4,12 @@
 
 https://colab.research.google.com
 
+Chap 2. Hello world in 텐서플로우
+Colaboratory 에서 GPU로 실행하기 goo.gl/M4BBk4
+MNIST 실습 goo.gl/UJ9GdT
+
+Chap 4. 가벼운 파이썬문법과 TF API 리뷰
+goo.gl/dcFygA
 
 Reference
 
