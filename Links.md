@@ -24,6 +24,17 @@ Sin 그래프 예측모델   http://goo.gl/7vBBUu
 비행기 이륙거리 예측모델   http://goo.gl/3Fk9Ui
 
 
+### Chap 8. CNN 실습
+
+Inception Module을 활용한 이미지분류기 데모   http://goo.gl/7JNwGM
+
+이미지 분류기 Retraining - 꽃 분류기만들기   http://goo.gl/iCGjuX
+
+
+### Chap 11. 시각화 도구 Tensor Board
+
+텐서보드 실행 실습   http://goo.gl/YqQ5MN
+
 
 ***
 
