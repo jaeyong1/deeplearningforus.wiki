@@ -33,7 +33,9 @@ Inception Module을 활용한 이미지분류기 데모   http://goo.gl/7JNwGM
 
 ### Chap 11. 시각화 도구 Tensor Board
 
-텐서보드 실행 실습   http://goo.gl/YqQ5MN
+텐서보드 실행 실습(1)   http://goo.gl/YqQ5MN
+
+텐서보드실습(2) - MNIST 학습과정 시각화    https://goo.gl/vX5hdJ
 
 
 ***
