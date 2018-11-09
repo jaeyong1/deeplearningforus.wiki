@@ -30,6 +30,8 @@ Inception Module을 활용한 이미지분류기 데모   http://goo.gl/7JNwGM
 
 이미지 분류기 Retraining - 꽃 분류기만들기   http://goo.gl/iCGjuX
 
+### Chap 10. RNN 실습
+HELLO단어기반 다음알파벳 예측하기    https://goo.gl/7fkbF4
 
 ### Chap 11. 시각화 도구 Tensor Board
 
