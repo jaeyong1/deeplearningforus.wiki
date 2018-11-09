@@ -1,5 +1,3 @@
-## 발표자료(PDF)
-
 
 ## 실습자료(Colab)
 
@@ -24,6 +22,14 @@ MNIST 숫자이미지 분류기 실습  http://goo.gl/RNCw2j
 Sin 그래프 예측모델   http://goo.gl/7vBBUu
 
 비행기 이륙거리 예측모델   http://goo.gl/3Fk9Ui
+
+
+
+***
+
+## 발표자료(PDF)
+
+***
 
 
 ## Reference
