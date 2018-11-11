@@ -42,6 +42,8 @@ HELLO단어기반 다음알파벳 예측하기    https://goo.gl/7fkbF4
 ### Chap 12. File로 파라미터 저장 저장
 
 변수하나 Save&Restore   https://goo.gl/Kt3mVu
+
+Sin그래프 Save&Restore    https://goo.gl/Hv3YDj
 ***
 
 ## 발표자료(PDF)
