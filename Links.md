@@ -39,7 +39,9 @@ HELLO단어기반 다음알파벳 예측하기    https://goo.gl/7fkbF4
 
 텐서보드실습(2) - MNIST 학습과정 시각화    https://goo.gl/vX5hdJ
 
+### Chap 12. File로 파라미터 저장 저장
 
+변수하나 Save&Restore   https://goo.gl/Kt3mVu
 ***
 
 ## 발표자료(PDF)
