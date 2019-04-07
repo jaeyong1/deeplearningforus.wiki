@@ -48,7 +48,7 @@ Sin그래프 Save&Restore    https://goo.gl/Hv3YDj
 
 ## 발표자료(PDF)
 
-[PDF Download](https://github.com/jaeyong1/deeplearningforus/raw/master/presentation/DeepLearningForUs_Presentation.pdf)
+[PDF Download](https://github.com/jaeyong1/deeplearningforus/raw/master/presentation/DeepLearningForUs_Presentation_2nd.pdf)
 
 
 ***
